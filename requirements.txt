@@ -1,0 +1,20 @@
+# Core Data Science & ML (required)
+numpy>=1.26.0
+pandas>=2.1.0
+scikit-learn>=1.4.0
+requests>=2.31.0
+joblib>=1.3.0
+
+# Visualization & Dashboard (recommended for CV demo)
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.20.0
+streamlit>=1.35.0
+
+# Optional boosting libraries (great for tabular time-series)
+lightgbm>=4.3.0
+xgboost>=2.0.0
+
+# Optional Deep Learning (LSTM/GRU in src/train_dl.py)
+# Install manually matching your Python/CUDA version:
+# pip install torch
